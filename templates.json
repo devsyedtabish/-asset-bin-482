@@ -231,11 +231,11 @@
     "amountContainerBorder": "#A855F7",
     "amountTextColor": "#1E1148",
     "infoPlacement": "INSIDE_FRAME",
-    "boxLeft": 0.166,
-    "boxTop": 0.424,
-    "boxRight": 0.834,
-    "boxBottom": 0.758,
-    "qrInnerPaddingFraction": 0.065
+    "boxLeft": 0.164,
+    "boxTop": 0.412,
+    "boxRight": 0.836,
+    "boxBottom": 0.752,
+    "qrInnerPaddingFraction": 0.045
   },
   {
     "id": "y2k_chrome",
@@ -343,10 +343,10 @@
     "amountContainerBorder": "#D97706",
     "amountTextColor": "#2B1B3D",
     "infoPlacement": "INSIDE_FRAME",
-    "boxLeft": 0.199,
-    "boxTop": 0.444,
-    "boxRight": 0.799,
-    "boxBottom": 0.751,
-    "qrInnerPaddingFraction": 0.065
+    "boxLeft": 0.194,
+    "boxTop": 0.427,
+    "boxRight": 0.806,
+    "boxBottom": 0.749,
+    "qrInnerPaddingFraction": 0.045
   }
 ]
