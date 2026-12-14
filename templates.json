@@ -232,10 +232,10 @@
     "amountTextColor": "#1E1148",
     "infoPlacement": "INSIDE_FRAME",
     "boxLeft": 0.164,
-    "boxTop": 0.412,
+    "boxTop": 0.382,
     "boxRight": 0.836,
     "boxBottom": 0.752,
-    "qrInnerPaddingFraction": 0.045
+    "qrInnerPaddingFraction": 0.075
   },
   {
     "id": "y2k_chrome",
@@ -347,6 +347,6 @@
     "boxTop": 0.427,
     "boxRight": 0.806,
     "boxBottom": 0.749,
-    "qrInnerPaddingFraction": 0.045
+    "qrInnerPaddingFraction": 0.058
   }
 ]
