@@ -467,9 +467,9 @@
     "boxRight": 0.69,
     "boxBottom": 0.685,
     "qrInnerPaddingFraction": 0.06,
-    "infoTop": 0.71,
-    "infoBottom": 0.848,
-    "infoHorizontalMargin": 0.24
+    "infoTop": 0.728,
+    "infoBottom": 0.842,
+    "infoHorizontalMargin": 0.25
   },
   {
     "id": "layered_papercut_origami",
@@ -497,9 +497,9 @@
     "boxTop": 0.382,
     "boxRight": 0.768,
     "boxBottom": 0.687,
-    "qrInnerPaddingFraction": 0.095,
-    "infoTop": 0.706,
-    "infoBottom": 0.848,
+    "qrInnerPaddingFraction": 0.105,
+    "infoTop": 0.722,
+    "infoBottom": 0.835,
     "infoHorizontalMargin": 0.23
   },
   {
