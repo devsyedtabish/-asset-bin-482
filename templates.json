@@ -549,7 +549,7 @@
     "accentColor": "#C2410C",
     "borderStart": "#111111",
     "borderEnd": "#F97316",
-    "titleColor": "#FFF7ED",
+    "titleColor": "#141414",
     "subtitleColor": "#141414",
     "amountContainerBg": "#F5F1DC",
     "amountContainerBorder": "#141414",
@@ -562,7 +562,9 @@
     "qrInnerPaddingFraction": 0.06,
     "infoTop": 0.72,
     "infoBottom": 0.858,
-    "infoHorizontalMargin": 0.12
+    "infoHorizontalMargin": 0.12,
+    "upiPillOpacity": 1.0,
+    "nameBadgeStyle": "paper_cut"
   },
   {
     "id": "spider_comic",
